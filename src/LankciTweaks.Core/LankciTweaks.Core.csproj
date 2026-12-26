@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Platform-neutral logic: no WPF or Registry references, so it is unit-testable. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>LankciTweaks</RootNamespace>
+  </PropertyGroup>
+</Project>

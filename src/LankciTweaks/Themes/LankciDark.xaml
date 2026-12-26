@@ -1,0 +1,14 @@
+<!-- Application colors only. This does not change the Windows theme. -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="Brush.Window" Color="#12141A" />
+    <SolidColorBrush x:Key="Brush.Sidebar" Color="#0C0E13" />
+    <SolidColorBrush x:Key="Brush.Card" Color="#1B1F28" />
+    <SolidColorBrush x:Key="Brush.Hover" Color="#252B37" />
+    <SolidColorBrush x:Key="Brush.Selected" Color="#1F3A3A" />
+    <SolidColorBrush x:Key="Brush.Accent" Color="#4FD1B5" />
+    <SolidColorBrush x:Key="Brush.Text" Color="#EEF1F6" />
+    <SolidColorBrush x:Key="Brush.Muted" Color="#9AA3B2" />
+    <SolidColorBrush x:Key="Brush.Success" Color="#5BD68A" />
+    <SolidColorBrush x:Key="Brush.Warning" Color="#F2B661" />
+</ResourceDictionary>

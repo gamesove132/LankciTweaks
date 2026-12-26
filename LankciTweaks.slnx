@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LankciTweaks.Core/LankciTweaks.Core.csproj" />
+    <Project Path="src/LankciTweaks/LankciTweaks.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LankciTweaks.Tests/LankciTweaks.Tests.csproj" />
+  </Folder>
+</Solution>

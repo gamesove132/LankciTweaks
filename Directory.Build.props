@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>0.2.0</Version>
+    <Company>Lankci</Company>
+    <Product>LankciTweaks</Product>
+    <Copyright>Copyright (c) 2026 Lankci</Copyright>
+  </PropertyGroup>
+</Project>
