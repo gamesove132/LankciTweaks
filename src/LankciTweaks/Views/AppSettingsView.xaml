@@ -1,0 +1,25 @@
+<UserControl x:Class="LankciTweaks.Views.AppSettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:v="clr-namespace:LankciTweaks.Views">
+    <StackPanel MaxWidth="760" HorizontalAlignment="Left">
+        <TextBlock Text="{v:T nav.settings}" Style="{StaticResource PageTitle}" />
+        <Border Style="{StaticResource Row}">
+            <StackPanel>
+                <TextBlock Text="{v:T app.language}" FontWeight="SemiBold" />
+                <ComboBox ItemsSource="{Binding Languages}" SelectedItem="{Binding Selected}" DisplayMemberPath="Label"
+                          MinWidth="320" HorizontalAlignment="Left" Margin="0,8" />
+                <WrapPanel>
+                    <Button Content="{v:T common.apply}" Command="{Binding ApplyCommand}" Margin="0,0,8,4" />
+                    <Button Content="{v:T app.previous}" Command="{Binding PreviousCommand}" Margin="0,0,8,4" />
+                </WrapPanel>
+            </StackPanel>
+        </Border>
+        <Border Style="{StaticResource Row}">
+            <CheckBox IsChecked="{Binding KeepInTray}">
+                <TextBlock Text="{v:T app.tray}" TextWrapping="Wrap" />
+            </CheckBox>
+        </Border>
+        <Button Content="{v:T app.exit}" Command="{Binding ExitCommand}" HorizontalAlignment="Left" Margin="0,8,0,0" />
+    </StackPanel>
+</UserControl>
